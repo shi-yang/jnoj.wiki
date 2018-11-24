@@ -12,8 +12,12 @@ Welcome to the jnoj wiki!
 替换 `web/images/logo.png` 文件即可修改学校 LOGO； 在 `config/params.php` 中修改参照注释来修改学校名称。
 
 ### 2. 测评结果一直显示 `Pending` 怎么办？
-这说明测评机没有启动。如果启动了测评机还出现该问题，那可能是因为数据库信息没填对的原因导致测评机异常退出。
-请检查 `judge/config.ini` 文件的数据库信息是否正确。若数据库信息正确扔无法进行判题，
+这说明测评机没有启动。在 `judge` 目录运行如下命令启动测评机：
+```bash
+sudo ./dispatcher
+```
+如果启动了测评机还出现该问题，那可能是因为数据库信息没填对的原因导致测评机异常退出。
+请检查 `judge/config.ini` 文件的数据库信息是否正确。若数据库信息正确仍无法进行判题，
 在 `judge` 目录运行以下命令以调试模式启动测评机：
 ```bash
 sudo ./dispatcher -d
